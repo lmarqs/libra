@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+
+mise trust --quiet mise.toml
+mise install
+mise exec -- python -m venv .venv
+mise run setup
